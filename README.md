@@ -1,6 +1,6 @@
-### Hi, I'm softu 👋
+### Hi 👋
 
-I build small, open-source tools that make the web less annoying.
+We build small, open-source tools that make the web less annoying.
 
 ## Projects
 
@@ -24,7 +24,7 @@ I build small, open-source tools that make the web less annoying.
 
 <a href="https://github.com/softuxyz/fanfront"><img src="https://raw.githubusercontent.com/softuxyz/fanfront-site/main/assets/intro-preview.webp" width="640" alt="FanFront's intro: pop-ups pile onto a wiki page, then FanFront searches, reads and edits it cleanly" /></a>
 
-## Tools I use
+## Tools we use
 
 ![SvelteKit](https://img.shields.io/badge/SvelteKit-FF3E00?style=flat&logo=svelte&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
